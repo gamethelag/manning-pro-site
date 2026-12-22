@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>manning.pro</title>
+  <subtitle>Data engineer, physics graduate and maker of things. This is where I keep my CV, my projects and my writing.</subtitle>
+  <link href="https://manning.pro/feed.xml" rel="self"/>
+  <link href="https://manning.pro/"/>
+  <id>https://manning.pro/</id>
+  <author><name>Nicholas Manning</name></author>
+  <updated>2026-12-22T00:00:00.000Z</updated>
+  <entry>
+    <title>Why GT?</title>
+    <link href="https://manning.pro/posts/why-gt/"/>
+    <id>https://manning.pro/posts/why-gt/</id>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>How a gamertag became two letters that can mean anything.</summary>
+  </entry>
+</feed>
