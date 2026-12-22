@@ -277,7 +277,7 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
 /* Projects */
 .project { padding: 1.75rem 0; border-top: 1px solid var(--line); }
 .shot { display: block; margin-bottom: 1.25rem; }
-.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.shot img, img.shot { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 .shot:hover img { border-color: var(--accent); }
 .project h2 { margin: 0; font: 400 1.6rem/1.2 var(--serif); }
 .tags { margin: 0.35rem 0 0.75rem; color: var(--accent); font-size: 0.85rem; letter-spacing: 0.02em; }
